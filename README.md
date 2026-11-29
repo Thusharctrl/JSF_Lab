@@ -2,32 +2,6 @@
 
 A collection of Java Server Faces (JSF), JSP, Servlet, Spring-style CRUD, and supporting lab examples. The repository includes detailed and simplified versions of common Java web-programming experiments.
 
-## Contents
-
-| Section | Description |
-| --- | --- |
-| [`1A`](1A) | Servlet session example |
-| [`1B`](1B) | Alternate servlet session example |
-| [`2A`](2A) | JSP employee form and result example |
-| [`2B`](2B) | Alternate JSP employee form and result example |
-| [`3(mam changed final version)`](3(mam%20changed%20final%20version)) | Final student JSP/DAO example |
-| [`Exp4_Book`](Exp4_Book) | Book CRUD application example |
-| [`Exp5_Mobile`](Exp5_Mobile) | Mobile CRUD and REST-style application example |
-| [`C++ `](C%2B%2B%20) | Additional C/C++ lab programs |
-| [`EXAM MASTER.md `](exam%20master%20(alternate%20version).md) | Consolidated exam/reference IMP |
-
-The root Markdown files (`01_OS.md` through `05_UHV.md`) contain additional subject notes.
-
-## Technologies
-
-- Java
-- JSP and JSF concepts
-- Java Servlets
-- HTML and HTML templates
-- JDBC/JPA-style repository patterns
-- Spring application conventions
-- Maven-compatible project layout
-- Apache Tomcat or another Jakarta/Java EE-compatible application server
 
 ## Project overview
 
