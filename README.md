@@ -130,6 +130,7 @@ Contributions are welcome:
 5. Open a pull request with a brief description of the change.
 
 
+## readme inspector !! wont leave u bored
 ## MOVIATIONAL QUOTES.
 
 ### Dont judge a booook by its cover, goooo inside and discoverrrr.
