@@ -14,7 +14,7 @@ A collection of Java Server Faces (JSF), JSP, Servlet, Spring-style CRUD, and su
 | [`Exp4_Book`](Exp4_Book) | Book CRUD application example |
 | [`Exp5_Mobile`](Exp5_Mobile) | Mobile CRUD and REST-style application example |
 | [`C++ `](C%2B%2B%20) | Additional C/C++ lab programs |
-| [`exam master (alternate version).md`](exam%20master%20(alternate%20version).md) | Consolidated exam/reference notes |
+| [`EXAM MASTER `](exam%20master%20(alternate%20version).md) | Consolidated exam/reference notes |
 
 The root Markdown files (`01_OS.md` through `05_UHV.md`) contain additional subject notes.
 
@@ -112,7 +112,7 @@ JSF_Lab/
 ├── 03_TOC.md                            Theory of computation imp
 ├── 04_IDS.md                            Data science imp
 ├── 05_UHV.md                            Universal human values imp
-└── exam master (alternate version).md   Exam/reference imp(ALL IN ONE)
+└── EXAM MASTER .md   Exam/reference imp(ALL IN ONE)
 ```
 
 ## Study notes
