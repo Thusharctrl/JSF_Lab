@@ -129,6 +129,6 @@ Contributions are welcome:
 4. Do not upload credentials or machine-specific configuration.
 5. Open a pull request with a brief description of the change.
 
-## dont judge a booook by its cover, goooo in and discoverrrr.
+# dont judge a booook by its cover, goooo in and discoverrrr.
 ## 
 
