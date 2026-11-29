@@ -942,4 +942,4 @@ Decisions use only evidence that exists in the five source files. Where an origi
 Exact wording of every question beyond the register's paraphrase · D25/J26 OS sub-question labels and marks · which algorithms were in which OS scheduling question · the four 4-language bundles in TOC D24 (Q1a, Q2a, Q5a) and the Q6a PDA languages · D24 Banker's / page-replacement / disk-scheduling data sets · D25 CNC and IDS format (MCQ vs descriptive) per topic · whether OS MSE-II covers synchronisation under Unit II · the CNC data-communication count · D25 Unit III question pairing (CNC, IDS).
 
 ---
-*End of guide. Single deliverable; no checklist, schedule or tracker included by design.*
+*TERMINATOR*
