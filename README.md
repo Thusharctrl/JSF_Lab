@@ -107,12 +107,12 @@ JSF_Lab/
 ├── Exp4_Book/                           Book CRUD example
 ├── Exp5_Mobile/                         Mobile CRUD example
 ├── C++ /                                Additional C/C++ programs
-├── 01_OS.md                             Operating systems notes
-├── 02_CNC.md                            CNC notes
-├── 03_TOC.md                            Theory of computation notes
-├── 04_IDS.md                            Data science notes
-├── 05_UHV.md                            Universal human values notes
-└── exam master (alternate version).md   Exam/reference notes
+├── 01_OS.md                             Operating systems imp
+├── 02_CNC.md                            CNC imp
+├── 03_TOC.md                            Theory of computation imp
+├── 04_IDS.md                            Data science imp
+├── 05_UHV.md                            Universal human values imp
+└── exam master (alternate version).md   Exam/reference imp(ALL IN ONE)
 ```
 
 ## Study notes
