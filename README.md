@@ -129,6 +129,13 @@ Contributions are welcome:
 4. Do not upload credentials or machine-specific configuration.
 5. Open a pull request with a brief description of the change.
 
-# dont judge a booook by its cover, goooo in and discoverrrr.
-## 
 
+## MOVIATIONAL QUOTES.
+
+### Dont judge a booook by its cover, goooo inside and discoverrrr.
+
+### If your feelig Down , stand up.
+
+### To chase your Dreams, go to sleep.
+
+###  being alone in Dark doesnt mean you need a torch; it means you need to dicover the light within you. 🪔
