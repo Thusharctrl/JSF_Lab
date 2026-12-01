@@ -1,3 +1,4 @@
+
 #include <iostream>
 using namespace std;
 
@@ -7,14 +8,14 @@ protected:
     char name[30];
 
 public:
-    void readStudent() {
+    void read() {
         cout << "Enter roll number: ";
         cin >> rollno;
         cout << "Enter name: ";
         cin >> name;
     }
 
-    void showStudent() {
+    void display() {
         cout << "Roll No: " << rollno << endl;
         cout << "Name: " << name << endl;
     }
@@ -24,13 +25,14 @@ class MEDICAL : public STUDENT {
     char branch[30];
 
 public:
-    void readMedical() {
+    void read() {
+        STUDENT::read();
         cout << "Enter medical branch: ";
         cin >> branch;
     }
 
-    void showMedical() {
-        showStudent();
+    void display() {
+        STUDENT::display();
         cout << "Course: MEDICAL" << endl;
         cout << "Branch: " << branch << endl;
     }
@@ -40,13 +42,14 @@ class ENGINEERING : public STUDENT {
     int marks;
 
 public:
-    void readEngg() {
+    void read() {
+        STUDENT::read();
         cout << "Enter total marks: ";
         cin >> marks;
     }
 
-    void showEngg() {
-        showStudent();
+    void display() {
+        STUDENT::display();
         cout << "Course: ENGINEERING" << endl;
         cout << "Marks: " << marks << endl;
     }
@@ -57,18 +60,16 @@ int main() {
     ENGINEERING e;
 
     cout << "--- Medical Student ---" << endl;
-    m.readStudent();
-    m.readMedical();
+    m.read();
 
     cout << "--- Engineering Student ---" << endl;
-    e.readStudent();
-    e.readEngg();
+    e.read();
 
     cout << "\n--- Medical Student Details ---" << endl;
-    m.showMedical();
+    m.display();
 
     cout << "\n--- Engineering Student Details ---" << endl;
-    e.showEngg();
+    e.display();
 
     return 0;
 }
