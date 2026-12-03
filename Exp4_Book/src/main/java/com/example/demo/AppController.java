@@ -1,43 +1,42 @@
 package com.example.demo;
-import org.springframework.beans.factory.annotation.*;
-import org.springframework.stereotype.*;
-import org.springframework.ui.*;
-import org.springframework.web.bind.annotation.*;
 
+import java.util.*;
+import org.springframework.beans.factory.annotation.*;
+import org.springframework.web.bind.annotation.*;
+import org.springframework.ui.*;
+import org.springframework.stereotype.*;
 @Controller
 public class AppController {
- @Autowired
- BookManager manager;
-    
- @GetMapping("/")
- public String home(Model m) {
- m.addAttribute("booklist", manager.getAll());
- return "index";
- }
-    
- @GetMapping("/new")
- public String create() {
- return "create_book_form";
- }
-    
- @PostMapping("/save")
- public String save(@ModelAttribute Book b) {
- manager.save(b);
- return "redirect:/";
- }
-    
- @GetMapping("/edit/{id}")
- public String edit(@PathVariable Long id, Model m) {
- Book b = manager.get(id);
- if (b == null) return "redirect:/";
- m.addAttribute("book", b);
- return "edit_form";
- }
-    
- @GetMapping("/delete/{id}")
- public String delete(@PathVariable Long id) {
- if (manager.get(id) != null) manager.delete(id);
- return "redirect:/";
- }
-    
+	@Autowired
+	BookManager manager;
+	
+	@GetMapping("/")
+	public String getAll(Model model) {
+		model.addAttribute("booklist", manager.getAll());
+		return "index";
+	}
+	
+	@GetMapping("/new")
+	public String addBook() {
+		return "create";
+	}
+	
+	@GetMapping("/edit/{id}")
+	public String editBook(@PathVariable Long id, Model model) {
+		model.addAttribute("book", manager.get(id));
+		return "edit";
+	}
+	
+	@GetMapping("/delete/{id}")
+	public String deleteBook(@PathVariable Long id) {
+		manager.delete(id);
+		return "redirect:/";
+	}
+	
+	@PostMapping("/save")
+	public String save(@ModelAttribute Book b) {
+		manager.save(b);
+		return "redirect:/";
+	}
+	
 }
