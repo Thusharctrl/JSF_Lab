@@ -1,82 +1,63 @@
 package com.example.demo;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 
 @Entity
-@Table(name = "mobile")
 public class Mobile {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    Long id;
 
-    @Column(name = "model_name")
-    private String modelName;
+    String name;
+    int model;
+    String os;
+    String manufacturer;
+    String country;
 
-    @Column(name = "model_number")
-    private String modelNumber;
-
-    @Column(name = "operating_system")
-    private String operatingSystem;
-
-    private String manufacturer;
-
-    @Column(name = "country_of_origin")
-    private String countryOfOrigin;
-
-    public Mobile() {
-    }
+    public Mobile() {}
 
     public Long getId() {
         return id;
     }
 
-    public void setId(Long id) {
-        this.id = id;
+    public String getName() {
+        return name;
     }
 
-    public String getModelName() {
-        return modelName;
+    public int getModel() {
+        return model;
     }
 
-    public void setModelName(String modelName) {
-        this.modelName = modelName;
-    }
-
-    public String getModelNumber() {
-        return modelNumber;
-    }
-
-    public void setModelNumber(String modelNumber) {
-        this.modelNumber = modelNumber;
-    }
-
-    public String getOperatingSystem() {
-        return operatingSystem;
-    }
-
-    public void setOperatingSystem(String operatingSystem) {
-        this.operatingSystem = operatingSystem;
+    public String getOs() {
+        return os;
     }
 
     public String getManufacturer() {
         return manufacturer;
     }
 
+    public String getCountry() {
+        return country;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setModel(int model) {
+        this.model = model;
+    }
+
+    public void setOs(String os) {
+        this.os = os;
+    }
+
     public void setManufacturer(String manufacturer) {
         this.manufacturer = manufacturer;
     }
 
-    public String getCountryOfOrigin() {
-        return countryOfOrigin;
-    }
-
-    public void setCountryOfOrigin(String countryOfOrigin) {
-        this.countryOfOrigin = countryOfOrigin;
+    public void setCountry(String country) {
+        this.country = country;
     }
 }
