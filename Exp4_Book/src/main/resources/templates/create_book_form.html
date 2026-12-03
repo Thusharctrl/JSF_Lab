@@ -1,21 +1,26 @@
+
 <!DOCTYPE html>
 <html xmlns:th="http://www.thymeleaf.org">
-<head>
-    <meta charset="UTF-8">
-    <title>Create Book</title>
-</head>
 <body>
-<div align="center">
-    <h1>Create New Book</h1>
-    <form th:action="@{/save}" th:object="${book}" method="post">
-        Title: <input type="text" th:field="*{title}" required><br>
-        Authors: <input type="text" th:field="*{authors}" required><br>
-        Edition: <input type="text" th:field="*{edition}" required><br>
-        Publication: <input type="text" th:field="*{publication}" required><br>
-        Price: <input type="number" step="0.01" min="0" th:field="*{price}" required><br>
-        <button type="submit">Save Book</button>
-    </form>
-    <a th:href="@{/}">Back to List</a>
-</div>
+
+<h2 th:text="${book.id == null ? 'Add Book' : 'Edit Book'}">
+</h2>
+
+<form th:action="@{/save}" th:object="${book}" method="post">
+
+    <input type="hidden" th:field="*{id}">
+
+    Title: <input type="text" th:field="*{title}"><br><br>
+    Authors: <input type="text" th:field="*{authors}"><br><br>
+    Edition: <input type="text" th:field="*{edition}"><br><br>
+    Publication: <input type="text" th:field="*{publication}"><br><br>
+    Price: <input type="number" step="0.01" th:field="*{price}"><br><br>
+
+    <button type="submit">Save</button>
+
+</form>
+
+<a href="/">Back</a>
+
 </body>
 </html>
