@@ -31,10 +31,15 @@ public class AppController {
         manager.save(m);
     }
 
-    @PutMapping("/mobile")
-    public void update(@RequestBody Mobile m) {
-        manager.save(m);
-    }
+   @PutMapping("/mobile")
+    public ResponseEntity<Mobile> update(@RequestBody Mobile m) {
+
+    if (!manager.exists(m.getId()))
+        return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+
+    manager.save(m);
+    return new ResponseEntity<>(HttpStatus.OK);
+}
 
     @DeleteMapping("/mobile/{id}")
     public ResponseEntity<Mobile> delete(@PathVariable Long id) {
