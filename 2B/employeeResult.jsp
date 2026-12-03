@@ -36,18 +36,15 @@
         <ul><%=errors%></ul>
         <%
             } else {
-                int age = Integer.parseInt(a);
-                int birthYear = java.util.Calendar.getInstance().get(java.util.Calendar.YEAR) - age;
-                String details = name + " - " + dept;
-                
         %>
-        <h3>All details are valid!</h3>
-        <br>Employee ID: <%= id %><br>
-        Name and Department: <%= details %><br>
-        Birth Year: <%= birthYear %><br>
-        Email: <%= email%>
-        <%
-            }
+    <h3>All details are valid!</h3>
+    Employee ID: <%= id %><br>
+    Name: <%= name %><br>
+    Age: <%= a %><br>
+    Department: <%= dept %><br>
+    Email: <%= email %><br>
+       <%
+         }
         %>
 
         <a href="employeeForm.jsp">Go back to the form</a>
