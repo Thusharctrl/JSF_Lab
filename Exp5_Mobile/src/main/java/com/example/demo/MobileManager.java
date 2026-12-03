@@ -1,8 +1,6 @@
 package com.example.demo;
 
-import java.util.List;
-import java.util.Optional;
-
+import java.util.*;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -10,25 +8,25 @@ import org.springframework.stereotype.Service;
 public class MobileManager {
 
     @Autowired
-    private MobileRepository repository;
+    MobileRepository repo;
 
-    public List<Mobile> getAllMobile() {
-        return repository.findAll();
+    public List<Mobile> getAll() {
+        return repo.findAll();
     }
 
-    public Optional<Mobile> getMobileById(Long id) {
-        return repository.findById(id);
+    public Mobile get(Long id) {
+        return repo.findById(id).get();
     }
 
-    public Mobile saveMobile(Mobile mobile) {
-        return repository.save(mobile);
+    public void save(Mobile m) {
+        repo.save(m);
+    }
+
+    public void delete(Long id) {
+        repo.deleteById(id);
     }
 
     public boolean exists(Long id) {
-        return repository.existsById(id);
-    }
-
-    public void deleteMobile(Long id) {
-        repository.deleteById(id);
+        return repo.existsById(id);
     }
 }
