@@ -94,3 +94,12 @@ public class StudentDAO {
         return n;
     }
 }
+
+
+
+CREATE TABLE student (
+    roll_no INT PRIMARY KEY,
+    name VARCHAR(150),
+    email VARCHAR(150),
+    age INT
+);
