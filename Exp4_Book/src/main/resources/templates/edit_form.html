@@ -1,20 +1,19 @@
 <!DOCTYPE html>
-<html xmlns:th="http://www.thymeleaf.org">
-<head><meta charset="UTF-8"><title>Edit Book</title></head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
 <body>
-<h1>Edit Book Details</h1>
-    
-<form th:action="@{/save}" th:object="${book}" method="post">
- <input type="hidden" th:field="*{id}">
-    
- Title: <input type="text" th:field="*{title}"><br><br>
- Author: <input type="text" th:field="*{author}"><br><br>
- Edition: <input type="text" th:field="*{edition}"><br><br>
- Publication: <input type="text" th:field="*{publication}"><br><br>
- Price: <input type="number" th:field="*{price}"><br><br>
-    
- <button type="submit">Save</button>
-</form>
-<a href="/">Back</a>
+    <form action="/save" method="post" th:object="${book}">
+        <input type="hidden" th:field="*{id}">
+        Title: <input th:field="*{title}"><br>
+        Author: <input th:field="*{author}"><br>
+        Edition: <input th:field="*{edition}"><br>
+        Publication: <input th:field="*{publication}"><br>
+        Price: <input type="number" th:field="*{price}"><br>
+        <input type="submit" value="Udpate">
+    </form>
 </body>
 </html>
