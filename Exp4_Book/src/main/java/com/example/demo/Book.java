@@ -38,4 +38,28 @@ public class Book {
 	public void setTitle(String title) {
 		this.title=title;
 	}
+
+	public String getEdition() {
+        return edition;
+   }
+
+    public void setEdition(String edition) {
+        this.edition = edition;
+   }
+
+   public String getPublication() {
+        return publication;
+    }
+
+   public void setPublication(String publication) {
+        this.publication = publication;
+    }
+
+    public int getPrice() {
+        return price;
+    }
+
+    public void setPrice(int price) {
+         this.price = price;
+    }
 }
