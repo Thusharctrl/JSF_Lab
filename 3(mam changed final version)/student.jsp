@@ -74,26 +74,18 @@ try {
 
 <h3>Student Records</h3>
 
-<table border="1">
-<tr>
-    <th>Roll No</th>
-    <th>Name</th>
-    <th>Email</th>
-    <th>Age</th>
-</tr>
-
 <%
 for (String[] s : records) {
 %>
-<tr>
-    <td><%= s[0] %></td>
-    <td><%= s[1] %></td>
-    <td><%= s[2] %></td>
-    <td><%= s[3] %></td>
-</tr>
+    Roll No: <%= s[0] %><br>
+    Name: <%= s[1] %><br>
+    Email: <%= s[2] %><br>
+    Age: <%= s[3] %><br>
+    <hr>
 <%
 }
 %>
+
 
 </table>
 
