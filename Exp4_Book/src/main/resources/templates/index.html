@@ -1,24 +1,21 @@
-
 <!DOCTYPE html>
 <html xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Book List</title></head>
 <body>
-
-<h2>Book List</h2>
-
-<a href="/new">Add New Book</a>
-
-<div th:each="b : ${books}">
-    <hr>
-    ID: <span th:text="${b.id}"></span><br>
-    Title: <span th:text="${b.title}"></span><br>
-    Authors: <span th:text="${b.authors}"></span><br>
-    Edition: <span th:text="${b.edition}"></span><br>
-    Publication: <span th:text="${b.publication}"></span><br>
-    Price: <span th:text="${b.price}"></span><br>
-
-    <a th:href="@{/edit/{id}(id=${b.id})}">Edit</a>
-    <a th:href="@{/delete/{id}(id=${b.id})}">Delete</a>
-</div>
-
+<h1>Book List</h1>
+<a href="/new">Create New Book</a>
+<hr>
+    
+<p th:each="b : ${booklist}">
+ <span th:text="${b.id}"></span> |
+ <span th:text="${b.title}"></span> |
+ <span th:text="${b.author}"></span> |
+ <span th:text="${b.edition}"></span> |
+ <span th:text="${b.publication}"></span> |
+ <span th:text="${b.price}"></span>
+    
+ <a th:href="@{/edit/{id}(id=${b.id})}">Edit</a>
+ <a th:href="@{/delete/{id}(id=${b.id})}">Delete</a>
+</p>
 </body>
 </html>
