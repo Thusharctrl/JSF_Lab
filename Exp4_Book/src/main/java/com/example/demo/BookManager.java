@@ -1,29 +1,26 @@
 package com.example.demo;
-
 import java.util.List;
-
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 @Service
 public class BookManager {
-
-    @Autowired
-    private BookRepository repository;
-
-    public List<Book> getAllBooks() {
-        return repository.findAll();
-    }
-
-    public Book getBookById(Long id) {
-        return repository.findById(id).orElse(null);
-    }
-
-    public void saveBook(Book book) {
-        repository.save(book);
-    }
-
-    public void deleteBook(Long id) {
-        repository.deleteById(id);
-    }
+ @Autowired
+ BookRepository repository;
+    
+ public List<Book> getAll() {
+ return repository.findAll();
+ }
+    
+ public Book get(Long id) {
+ return repository.findById(id).orElse(null);
+ }
+    
+ public void save(Book b) {
+ repository.save(b);
+ }
+    
+ public void delete(Long id) {
+ repository.deleteById(id);
+ }
 }
