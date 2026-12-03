@@ -5,12 +5,12 @@ import jakarta.persistence.*;
 public class Book {
 	@Id
 	@GeneratedValue(strategy=GenerationType.IDENTITY)
-	Long id;
-	String author;
-	String title;
- String edition;
- String publication;
- int price;
+    private Long id;
+    private String author;
+	private String title;
+	private String edition;
+	private String publication;
+	private int price;
 	
 	public Book() {
 	}
