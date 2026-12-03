@@ -1,18 +1,19 @@
 <!DOCTYPE html>
-<html>
-<head><meta charset="UTF-8"><title>Create Book</title></head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    
 <body>
-<h1>Create New Book</h1> 
-    
-<form action="/save" method="post">
-    
- Title: <input type="text" name="title"><br><br>
- Author: <input type="text" name="author"><br><br>
- Edition: <input type="text" name="edition"><br><br>
- Publication: <input type="text" name="publication"><br><br>
- Price: <input type="number" name="price"><br><br>
-
- <button type="submit">Save</button>
-</form>
+    <form action="/save" method="post">
+        Title: <input type="text" name="title" id=""><br>
+        Author: <input type="text" name="author" id=""><br>
+        Edition: <input type="text" name="edition"><br>
+        Publication: <input type="text" name="publication"><br>
+        Price: <input type="number" name="price"><br>
+        <input type="submit" value="Submit">
+    </form>
 </body>
 </html>
