@@ -2,31 +2,25 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Book List</title>
 </head>
 <body>
-    <h2>Book List</h2>
-    <a href="/new">Add Book</a>
-    <table border="1">
-        <tr>
-            <th>ID</th>
-            <th>Title</th>
-            <th>Author</th>
-            <th>Action</th>
-        </tr>
 
-        <tr th:each="b : ${booklist}">
-            <td th:text="${b.id}"></td>
-            <td th:text="${b.title}"></td>
-            <td th:text="${b.author}"></td>
-            <td>
-                <a th:href="@{'/edit/' + ${b.id}}">Edit</a>
-		<a th:href="@{'/delete/' + ${b.id}}">Delete</a>
-            </td>
-            
-        </tr>
+<h2>Book List</h2>
+<a href="/new">Add Book</a>
 
-    </table>
+<div th:each="b : ${booklist}">
+    <hr>
+    ID: <span th:text="${b.id}"></span><br>
+    Title: <span th:text="${b.title}"></span><br>
+    Author: <span th:text="${b.author}"></span><br>
+    Edition: <span th:text="${b.edition}"></span><br>
+    Publication: <span th:text="${b.publication}"></span><br>
+    Price: <span th:text="${b.price}"></span><br>
+
+    <a th:href="@{'/edit/' + ${b.id}}">Edit</a>
+    <a th:href="@{'/delete/' + ${b.id}}">Delete</a>
+</div>
+
 </body>
 </html>
