@@ -1,17 +1,13 @@
 
 <%@ page import="com.student.dao.StudentDAO,java.util.*" %>
-<html>
-<body>
-
-<h2>Student CRUD Operations</h2>
 
 <%
 StudentDAO dao = new StudentDAO();
 String message = "";
 String action = request.getParameter("action");
 
-if (action != null) {
-    try {
+try {
+    if (action != null) {
         int roll = Integer.parseInt(request.getParameter("roll_no"));
 
         if ("add".equals(action)) {
@@ -20,7 +16,7 @@ if (action != null) {
                 request.getParameter("email"),
                 Integer.parseInt(request.getParameter("age")));
 
-            message = "Student added successfully.";
+            message = n > 0 ? "Student added successfully." : "Not added.";
         }
 
         else if ("update".equals(action)) {
@@ -38,13 +34,12 @@ if (action != null) {
             message = n > 0 ? "Student deleted successfully."
                             : "Student not found.";
         }
-
-    } catch (Exception e) {
-        message = "Error: " + e.getMessage();
     }
+} catch (Exception e) {
+    message = "Error: " + e.getMessage();
 }
 
-List<String[]> records = null;
+List<String[]> records = new ArrayList<>();
 
 try {
     records = dao.getAllStudents();
@@ -54,52 +49,53 @@ try {
 }
 %>
 
+<html>
+<head>
+    <title>Student CRUD</title>
+</head>
+<body>
+
+<h2>Student CRUD</h2>
+
 <h3><%= message %></h3>
 
-<h3>Add Student</h3>
 <form method="post">
-    <input type="hidden" name="action" value="add">
-    Roll No: <input type="number" name="roll_no" required><br>
-    Name: <input type="text" name="name" required><br>
-    Email: <input type="email" name="email" required><br>
-    Age: <input type="number" name="age" required><br>
-    <input type="submit" value="Add Student">
-</form>
 
-<h3>Update Student</h3>
-<form method="post">
-    <input type="hidden" name="action" value="update">
-    Roll No: <input type="number" name="roll_no" required><br>
-    Name: <input type="text" name="name" required><br>
-    Email: <input type="email" name="email" required><br>
-    Age: <input type="number" name="age" required><br>
-    <input type="submit" value="Update Student">
-</form>
+    Roll No: <input type="number" name="roll_no"><br><br>
+    Name: <input type="text" name="name"><br><br>
+    Email: <input type="email" name="email"><br><br>
+    Age: <input type="number" name="age"><br><br>
 
-<h3>Delete Student</h3>
-<form method="post">
-    <input type="hidden" name="action" value="delete">
-    Roll No: <input type="number" name="roll_no" required><br>
-    <input type="submit" value="Delete Student">
+    <button type="submit" name="action" value="add">Add</button>
+    <button type="submit" name="action" value="update">Update</button>
+    <button type="submit" name="action" value="delete">Delete</button>
+
 </form>
 
 <h3>Student Records</h3>
 
+<table border="1">
+<tr>
+    <th>Roll No</th>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Age</th>
+</tr>
+
 <%
-if (records != null && !records.isEmpty()) {
-    for (String[] s : records) {
+for (String[] s : records) {
 %>
-    Roll No: <%= s[0] %><br>
-    Name: <%= s[1] %><br>
-    Email: <%= s[2] %><br>
-    Age: <%= s[3] %><br>
-    <hr>
+<tr>
+    <td><%= s[0] %></td>
+    <td><%= s[1] %></td>
+    <td><%= s[2] %></td>
+    <td><%= s[3] %></td>
+</tr>
 <%
-    }
-} else {
-    out.println("No student records found.");
 }
 %>
+
+</table>
 
 </body>
 </html>
