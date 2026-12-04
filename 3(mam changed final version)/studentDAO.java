@@ -1,4 +1,12 @@
 
+NOTE:::::::::::::<------------>
+heeeeey ! frdns i ve completely executed this make sure to do one change while executing
+make all the integer value replace it with string , strting from the creation of variables
+in database make all string 
+basically all the roll and age make to string instead of int there is some error in their sys when considered String.
+    
+
+    
 package com.student.dao;
 
 import java.sql.*;
